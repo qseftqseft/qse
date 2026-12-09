@@ -1,0 +1,24 @@
+.Æ,Æ/Æ+Æ-Æ>Æ<Æ=Æ Æ;Æ(Æ)Æ[Æ]Æ{Æ}Æ!Æ"Æ:Æ'
+
+
+//
+log
+functionÆconstÆletÆvarÆwhileÆforÆif
+trueÆfalseÆnull
+Date
+
+#
+
+
+
+
+
+console
+
+'
+11
+/usr/bin/bash
+ -c "pushd $(dirname '
+') && npm run dev && popd"
+letÆconstÆvarÆfunction
+

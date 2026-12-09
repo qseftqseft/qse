@@ -292,13 +292,18 @@ namespace qse
                     
                     foreach(string str in lnes)
                     {
-                        string[] st = str.Split(settings.ignclr, StringSplitOptions.RemoveEmptyEntries);
-                        for(int i = 1; i < st.Length; i++)
+                        string[] st = str.Split(settings.ignclrNoInitiator, StringSplitOptions.RemoveEmptyEntries);
+                        for(int i = 0; i < st.Length; i++)
                         {
-                            if( settings.types.Contains(st[i-1]) )
+                            if(i > 0) if( settings.types.Contains(st[i-1]) ) //here, st[i-1] is the type, and st[i] is the name
                             {
                                 if(!exps.ContainsKey(st[i])) exps.Add( st[i], st[i-1] );
-                                if(dosug) vars.Add(st[i-1] + match[0] + st[i]);
+                                if(dosug) if(!vars.Contains(st[i-1] + match[0] + st[i])) vars.Add(st[i-1] + match[0] + st[i]);
+                            }
+                            if( settings.initiators.Contains(st[i][0]) )
+                            {
+                                if(!exps.ContainsKey(st[i])) exps.Add( st[i], "var" );
+                                if(dosug) if(!vars.Contains("var" + match[0] + st[i])) vars.Add("var" + match[0] + st[i]);
                             }
                         }
                     }

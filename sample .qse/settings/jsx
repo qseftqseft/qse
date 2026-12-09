@@ -1,0 +1,24 @@
+.Æ,Æ/Æ+Æ-Æ>Æ=Æ Æ;Æ(Æ)Æ[Æ]Æ{Æ}Æ!Æ"Æ:Æ'
+
+<canvasÆ<colÆ<colgroupÆ<dataÆ<datalistÆ<ddÆ<delÆ<detailsÆ<dfnÆ<dialogÆ</canvasÆ</colÆ</colgroupÆ</dataÆ</datalistÆ</ddÆ</delÆ</detailsÆ</dfnÆ</dialog
+//Æ<divÆ<dlÆ<dtÆ<emÆ<fieldsetÆ<figcaptionÆ<figureÆ<footerÆ<formÆ<h1Æ</divÆ</dlÆ</dtÆ</emÆ</fieldsetÆ</figcaptionÆ</figureÆ</footerÆ</formÆ</h1
+logÆ<h2Æ<h3Æ<h4Æ<h5Æ<h6Æ<headÆ<headerÆ<hrÆ<htmlÆ<iÆ</h2Æ</h3Æ</h4Æ</h5Æ</h6Æ</headÆ</headerÆ</hrÆ</htmlÆ</i
+functionÆconstÆletÆvarÆwhileÆforÆifÆ<iframeÆ<imgÆ<inputÆ<insÆ<kbdÆ<labelÆ<legendÆ<liÆ<linkÆ<mainÆ</iframeÆ</imgÆ</inputÆ</insÆ</kbdÆ</labelÆ</legendÆ</liÆ</linkÆ</main
+trueÆfalseÆnullÆ<mapÆ<markÆ<menuÆ<metaÆ<meterÆ<navÆ<noscriptÆ<objectÆ<olÆ<optgroupÆ</mapÆ</markÆ</menuÆ</metaÆ</meterÆ</navÆ</noscriptÆ</objectÆ</olÆ</optgroup
+DateÆ<optionÆ<outputÆ<pÆ<paramÆ<pictureÆ<preÆ<progressÆ<qÆ<rpÆ<rtÆ</optionÆ</outputÆ</pÆ</paramÆ</pictureÆ</preÆ</progressÆ</qÆ</rpÆ</rt
+<rubyÆ<sÆ<sampÆ<scriptÆ<sectionÆ<selectÆ<smallÆ<sourceÆ<spanÆ<strongÆ</rubyÆ</sÆ</sampÆ</scriptÆ</sectionÆ</selectÆ</smallÆ</sourceÆ</spanÆ</strong
+#Æ<styleÆ<subÆ<summaryÆ<supÆ<svgÆ<tableÆ<tbodyÆ<tdÆ<templateÆ<textareaÆ<abbrÆ<acronymÆ<addressÆ<articleÆ<asideÆ<bdiÆ<bdoÆ<blockquoteÆ<bodyÆ<brÆ<captionÆ</styleÆ</subÆ</summaryÆ</supÆ</svgÆ</tableÆ</tbodyÆ</tdÆ</templateÆ</textareaÆ</abbrÆ</acronymÆ</addressÆ</articleÆ</asideÆ</bdiÆ</bdoÆ</blockquoteÆ</bodyÆ</brÆ</caption
+<tfootÆ<thÆ<theadÆ<timeÆ<titleÆ<trÆ<trackÆ<uÆ<ulÆ<varÆ</tfootÆ</thÆ</theadÆ</timeÆ</titleÆ</trÆ</trackÆ</uÆ</ulÆ</var
+<videoÆ<wbrÆ<baseÆ<buttonÆ<centerÆ<contentÆ<custom-tagÆ<fontÆ<frameÆ<framesetÆ<!--Æ</videoÆ</wbrÆ</baseÆ</buttonÆ</centerÆ</contentÆ</custom-tagÆ</fontÆ</frameÆ</framesetÆ--
+<isindexÆ<listingÆ<marqueeÆ<menuitemÆ<nobrÆ<noembedÆ<plaintextÆ<shadowÆ<spacerÆ<strikeÆ</isindexÆ</listingÆ</marqueeÆ</menuitemÆ</nobrÆ</noembedÆ</plaintextÆ</shadowÆ</spacerÆ</strike
+importÆfromÆ<ttÆ<xmpÆ<bigÆ<blinkÆ<bÆ<codeÆ<dfnÆ<acronymÆ<appletÆ<basefontÆ</ttÆ</xmpÆ</bigÆ</blinkÆ</bÆ</codeÆ</dfnÆ</acronymÆ</appletÆ</basefont
+<dirÆ<frameborderÆ<hgroupÆ<keygenÆ<multicolÆ<nextidÆ<rbÆ<rtcÆ<scopedÆ<thÆ</dirÆ</frameborderÆ</hgroupÆ</keygenÆ</multicolÆ</nextidÆ</rbÆ</rtcÆ</scopedÆ</th
+consoleÆ<tbodyÆ<tfootÆ<theadÆ<trÆ<tdÆ<thÆ<colÆ<colgroupÆ<captionÆ<summaryÆ</tbodyÆ</tfootÆ</theadÆ</trÆ</tdÆ</thÆ</colÆ</colgroupÆ</captionÆ</summary
+<doctypeÆ<htmlÆ<baseÆ<linkÆ<metaÆ<styleÆ<titleÆ<headÆ<bodyÆ<scriptÆ</doctypeÆ</htmlÆ</baseÆ</linkÆ</metaÆ</styleÆ</titleÆ</headÆ</bodyÆ</script
+"
+11
+/usr/bin/bash
+ -c "pushd $(dirname '
+') && st -z 16 -e npm run dev && popd"
+letÆconstÆvarÆfunctionÆimport
+

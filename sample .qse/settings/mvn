@@ -1,0 +1,23 @@
+.Æ,Æ/Æ+Æ-Æ>Æ<Æ=Æ Æ;Æ(Æ)Æ[Æ]Æ{Æ}Æ!Æ"Æ:
+black
+
+//
+AddÆReadAllTextÆReplace
+forÆforeachÆusingÆifÆelseÆswitchÆforÆwhileÆdoÆbreakÆcontinueÆreturnÆthrowÆtryÆcatchÆfinallyÆpublicÆprivateÆprotectedÆinternalÆstaticÆabstractÆsealedÆvirtualÆoverrideÆreadonlyÆconstÆvolatileÆnamespaceÆtypeofÆsizeofÆisÆasÆrefÆoutÆinÆparamsÆoperatorÆimp
+trueÆfalseÆnull
+intÆStringÆbooleanÆfloatÆdoubleÆcharÆobjectÆdecimalÆvoidÆStopwatch
+
+#
+
+FileÆListÆConsoleKeyInfoÆConsoleKey
+StartÆConcatÆReadKeyÆRemoveAtÆInsert
+usingÆargsÆcase
+
+Console
+
+"
+10
+/usr/bin/st
+ -f "monospace:size=18" -e /usr/bin/bash -c "dir='
+' /usr/lib/jvm/openjdk-25/bin/java -javaagent:/opt/intellij-idea/lib/idea_rt.jar=40175 -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /home/qseft/.m2/repository/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar:/home/qseft/.m2/repository/com/google/errorprone/error_prone_annotations/2.48.0/error_prone_annotations-2.48.0.jar:/home/qseft/Documents/GitHub/jawa-250/Bank/target/classes:/home/qseft/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.22.2/jackson-dataformat-xml-2.22.2.jar:/home/qseft/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.22.2/jackson-core-2.22.2.jar:/home/qseft/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.22/jackson-annotations-2.22.jar:/home/qseft/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.22.2/jackson-databind-2.22.2.jar:/home/qseft/.m2/repository/org/codehaus/woodstox/stax2-api/4.3.0/stax2-api-4.3.0.jar:/home/qseft/.m2/repository/com/fasterxml/woodstox/woodstox-core/7.2.0/woodstox-core-7.2.0.jar:/home/qseft/.m2/repository/com/fasterxml/woodstox/woodstox-core/7.2.2/woodstox-core-7.2.2.jar Main; exec /usr/bin/bash"
+booleanÆbyteÆsbyteÆcharÆdecimalÆdoubleÆfloatÆintÆuintÆnintÆnuintÆlongÆulongÆshortÆushortÆstringÆobjectÆdelegateÆdynamicÆStringÆvoid

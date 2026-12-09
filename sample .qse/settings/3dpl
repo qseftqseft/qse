@@ -1,0 +1,23 @@
+,Æ Æ(Æ)
+
+
+//
+dumpÆlogÆretÆfuncÆendfunc
+
+set
+jeÆjgÆjgeÆjlÆjleÆjmpÆjne
+
+
+addÆdivideÆmultiplyÆsubtract
+
+end
+
+
+
+
+'
+101
+/usr/bin/st
+ -f "monospace:size=18" -e /usr/bin/bash -c "php /home/qseft/Documents/GitHub/p3dpl/php.php 
+; exec /usr/bin/bash"
+:Æ_

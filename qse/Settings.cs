@@ -11,11 +11,14 @@ namespace qse
     class Settings
     {
         public char[]                         ignclr {get; set;}
+        public char[]              ignclrNoInitiator {get; set;}
         public char                              str {get; set;}
         public Dictionary<string, string[]>  colours {get; set;}
         public bool                             code {get; set;}
         public bool                          curfile {get; set;}
+        public bool                    initiatorable {get; set;}
         public string[]                        types {get; set;}
+        public char[]                     initiators {get; set;}
         public string                        runexec {get;}
         public string                       runflags {get;}
         public string                     runcommand {get;}
@@ -23,6 +26,9 @@ namespace qse
         public Settings(string file)
         {
             colours = new Dictionary<string, string[]>();
+            ignclrNoInitiator = new char[0];
+            initiators = new char[0];
+            
             
             if(!File.Exists(file))
                 throw new FileNotFoundException();
@@ -55,8 +61,15 @@ namespace qse
             {
                 code = true;
             }
-            
-            types = settings[22].Split('Æ');
+            if (settings[18].Length > 2 && settings[18][2] == '1')
+            {
+                initiatorable = true;
+                initiators = settings[22].Split('Æ').SelectMany(s => s.ToCharArray()).ToArray();;
+                ignclrNoInitiator = ignclr.Except(initiators).ToArray();
+            }
+            else {
+                types = settings[22].Split('Æ');
+            }
             
         }
         
